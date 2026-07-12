@@ -13,3 +13,8 @@ Efficiency: We use simple, optimized mathematical tools instead of heavy, compli
 
 The Goal:
 To make your hardware work as efficiently as possible by running small, focused AI workflows right where you work.
+
+---
+### Links
+* **[View Source Code on GitHub](https://github.com/bng0401974-eng/LATIVM-MatrixEngine-v2.0)**
+* **[Check out my latest Dev Logs](https://github.com/bng0401974-eng/LATIVM-MatrixEngine-v2.0/discussions)**
